@@ -68,6 +68,9 @@
         - label: AEAF 2026 award recipients
           url: https://aeaf.tv/hall-of-fame/aeaf-awards-2026-winners
           type: Recognition
+    - id: avengers-doomsday
+      title: "Avengers: Doomsday"
+      summary: Supported pre-production with a rapid post-visualisation workflow for previewing the character's masked appearance.
     - id: apex
       title: Apex
       url: https://www.rsp.com.au/our-work/filmography/apex/
